@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="9,"/>
+        <attribute name="authors" value="IT Park Bogot 2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 03:33:39 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE3OyIwMzoyOToxOSAiOzM3MTU="/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE3OyIwMzozMzozOSAiOzE7MzgyMA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, G" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="G" expression="Sqrt(a * b)"/>
+            <output expression="G" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

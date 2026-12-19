@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="8,"/>
+        <attribute name="authors" value="IT Park Bogot 2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 03:26:28 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE3OyIwMzoxNzo0OSAiOzM3MTU="/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE3OyIwMzoyNjoyOCAiOzI7MzgyMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, avg" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <assign variable="avg" expression="(a + b) / 2"/>
+            <output expression="avg" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

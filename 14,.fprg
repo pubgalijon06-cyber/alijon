@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="14,"/>
+        <attribute name="authors" value="IT Park Bogot 2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 03:48:43 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE5OyIwMzoyOTowMCAiOzM3MDc="/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE5OyIwMzo0ODo0MyAiOzE7MzgyMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="L, R, S" type="Real" array="False" size=""/>
+            <input variable="L"/>
+            <assign variable="R" expression="L/(2*3.14)"/>
+            <assign variable="S" expression="3.14*R^2"/>
+            <output expression="R" newline="True"/>
+            <output expression="S" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

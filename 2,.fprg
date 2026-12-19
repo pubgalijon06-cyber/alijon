@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="2,"/>
+        <attribute name="authors" value="IT Park Bogot 2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-15 03:10:39 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE1OyIwMzowOTozOCAiOzM3MTI="/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE1OyIwMzoxMDozOSAiOzE7MzgxMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, S" type="Real" array="False" size=""/>
+            <input variable="a"/>
+            <assign variable="S" expression="a*a"/>
+            <output expression="S" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

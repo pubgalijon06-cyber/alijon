@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="13,"/>
+        <attribute name="authors" value="IT Park Bogot 2"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 02:58:27 "/>
+        <attribute name="created" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE5OyIwMjo0NzoyMCAiOzM3MDg="/>
+        <attribute name="edited" value="SVQgUGFyayBCb2dvdCAyO1lZWVlZWVlZVVVVVVVVVTsyMDI2LTEyLTE5OyIwMjo1ODoyNyAiOzE7MzgyNQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="R1, R2, S1, S2, S3" type="Integer" array="False" size=""/>
+            <input variable="R1"/>
+            <input variable="R2"/>
+            <assign variable="S1" expression="Pi*R1"/>
+            <assign variable="S2" expression="Pi*R2"/>
+            <assign variable="S3" expression="Pi*(R1-R2)"/>
+            <output expression="S1" newline="True"/>
+            <output expression="S2" newline="True"/>
+            <output expression="S3" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
